@@ -1,0 +1,38 @@
+{
+  "tests": 4,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Geometry",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "TestTransformationComposition",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/internal\/fuzzing\/test.cpp",
+          "line": 419
+        }
+      ]
+    },
+    {
+      "name": "GeometryTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "RoundTransformation",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/internal\/fuzzing\/test.cpp",
+          "line": 446
+        },
+        {
+          "name": "RandomRotateReflect",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/internal\/fuzzing\/test.cpp",
+          "line": 523
+        },
+        {
+          "name": "RandomRotateReflectScale",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/internal\/fuzzing\/test.cpp",
+          "line": 564
+        }
+      ]
+    }
+  ]
+}

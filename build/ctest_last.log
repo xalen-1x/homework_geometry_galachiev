@@ -1,0 +1,123 @@
+Test project /home/vito/prac_c++/homework/geometry/build
+      Start  1: Point.ConstructionAndComparison
+ 1/59 Test  #1: Point.ConstructionAndComparison ..........................................   Passed    0.00 sec
+      Start  2: Line.ConstructionAndComparison
+ 2/59 Test  #2: Line.ConstructionAndComparison ...........................................   Passed    0.00 sec
+      Start  3: Polygon.Construction
+ 3/59 Test  #3: Polygon.Construction .....................................................   Passed    0.00 sec
+      Start  4: Polygon.GetVerticesOfRValue
+ 4/59 Test  #4: Polygon.GetVerticesOfRValue ..............................................   Passed    0.00 sec
+      Start  5: Polygon.PerimeterAndArea
+ 5/59 Test  #5: Polygon.PerimeterAndArea .................................................   Passed    0.00 sec
+      Start  6: Polygon.IsConvex
+ 6/59 Test  #6: Polygon.IsConvex .........................................................   Passed    0.00 sec
+      Start  7: Polygon.ContainsPoint
+ 7/59 Test  #7: Polygon.ContainsPoint ....................................................   Passed    0.00 sec
+      Start  8: Polygon.TrivialComparisons
+ 8/59 Test  #8: Polygon.TrivialComparisons ...............................................   Passed    0.00 sec
+      Start  9: Polygon.Comparisons
+ 9/59 Test  #9: Polygon.Comparisons ......................................................   Passed    0.02 sec
+      Start 10: Polygon.Transforms
+10/59 Test #10: Polygon.Transforms .......................................................   Passed    0.00 sec
+      Start 11: Ellipse.ConstructionAndGetters
+11/59 Test #11: Ellipse.ConstructionAndGetters ...........................................   Passed    0.00 sec
+      Start 12: Rectangle.Construction
+12/59 Test #12: Rectangle.Construction ...................................................   Passed    0.00 sec
+      Start 13: Triangle.ConstructionAndGetters
+13/59 Test #13: Triangle.ConstructionAndGetters ..........................................   Passed    0.00 sec
+      Start 14: Basic.Distance
+14/59 Test #14: Basic.Distance ...........................................................   Passed    0.00 sec
+      Start 15: Basic.SanityCheck
+15/59 Test #15: Basic.SanityCheck ........................................................   Passed    0.24 sec
+      Start 16: Basic.Shape
+16/59 Test #16: Basic.Shape ..............................................................   Passed    0.00 sec
+      Start 17: Polygon.Equality
+17/59 Test #17: Polygon.Equality .........................................................   Passed    0.00 sec
+      Start 18: Polygon.Convexity
+18/59 Test #18: Polygon.Convexity ........................................................   Passed    0.00 sec
+      Start 19: Polygon.Area
+19/59 Test #19: Polygon.Area .............................................................   Passed    0.00 sec
+      Start 20: Polygon.SimilarityCongruency
+20/59 Test #20: Polygon.SimilarityCongruency .............................................   Passed    0.00 sec
+      Start 21: Polygon.Transform
+21/59 Test #21: Polygon.Transform ........................................................   Passed    0.00 sec
+      Start 22: Inheritance.Equality
+22/59 Test #22: Inheritance.Equality .....................................................   Passed    0.00 sec
+      Start 23: Inheritance.Inequality
+23/59 Test #23: Inheritance.Inequality ...................................................   Passed    0.00 sec
+      Start 24: Stress.ContaintsPoint
+24/59 Test #24: Stress.ContaintsPoint ....................................................   Passed    0.00 sec
+      Start 25: Rectangle.ConstructFromRatio
+25/59 Test #25: Rectangle.ConstructFromRatio .............................................   Passed    0.00 sec
+      Start 26: Ellipse.Basic
+26/59 Test #26: Ellipse.Basic ............................................................   Passed    0.00 sec
+      Start 27: Triangle.Basic
+27/59 Test #27: Triangle.Basic ...........................................................   Passed    0.00 sec
+      Start 28: PolygonExtra.EqualityVariants
+28/59 Test #28: PolygonExtra.EqualityVariants ............................................   Passed    0.00 sec
+      Start 29: PolygonExtra.CongruentSquares
+29/59 Test #29: PolygonExtra.CongruentSquares ............................................   Passed    0.00 sec
+      Start 30: PolygonExtra.SimilarSquaresAndRectangle
+30/59 Test #30: PolygonExtra.SimilarSquaresAndRectangle ..................................   Passed    0.00 sec
+      Start 31: PolygonExtra.DerivedShapesSimilarityAndCongruence
+31/59 Test #31: PolygonExtra.DerivedShapesSimilarityAndCongruence ........................   Passed    0.00 sec
+      Start 32: PolygonExtra.ConcavityAndPointInclusion
+32/59 Test #32: PolygonExtra.ConcavityAndPointInclusion ..................................   Passed    0.00 sec
+      Start 33: Transformations.RotationKeepsPerimeterAndArea
+33/59 Test #33: Transformations.RotationKeepsPerimeterAndArea ............................   Passed    0.00 sec
+      Start 34: Transformations.ScalingChangesPerimeterAndArea
+34/59 Test #34: Transformations.ScalingChangesPerimeterAndArea ...........................   Passed    0.00 sec
+      Start 35: Transformations.ScalingWithNegativeCoefficient
+35/59 Test #35: Transformations.ScalingWithNegativeCoefficient ...........................   Passed    0.00 sec
+      Start 36: Transformations.TriangleTransformComposition_FuzzPreview
+36/59 Test #36: Transformations.TriangleTransformComposition_FuzzPreview .................   Passed    0.00 sec
+      Start 37: Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview
+37/59 Test #37: Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview ...   Passed    0.00 sec
+      Start 38: Transformations.ReflectionByLine
+38/59 Test #38: Transformations.ReflectionByLine .........................................   Passed    0.00 sec
+      Start 39: GeometryTheorems.ButterflyLemma
+39/59 Test #39: GeometryTheorems.ButterflyLemma ..........................................   Passed    0.00 sec
+      Start 40: GeometryTheorems.PtolemyForCyclicQuadrilateral
+40/59 Test #40: GeometryTheorems.PtolemyForCyclicQuadrilateral ...........................   Passed    0.00 sec
+      Start 41: GeometryTheorems.GeometricMeanInRightTriangle
+41/59 Test #41: GeometryTheorems.GeometricMeanInRightTriangle ............................   Passed    0.00 sec
+      Start 42: GeometryTheorems.EGEParallelogramTrapezoidArea
+42/59 Test #42: GeometryTheorems.EGEParallelogramTrapezoidArea ...........................   Passed    0.00 sec
+      Start 43: PolymorphismExtra.VirtualAreaAndPerimeter
+43/59 Test #43: PolymorphismExtra.VirtualAreaAndPerimeter ................................   Passed    0.00 sec
+      Start 44: PolymorphismExtra.HeterogeneousPolygonComparison
+44/59 Test #44: PolymorphismExtra.HeterogeneousPolygonComparison .........................   Passed    0.00 sec
+      Start 45: TriangleExtra.InscribedAndCircumscribedCircleRight345
+45/59 Test #45: TriangleExtra.InscribedAndCircumscribedCircleRight345 ....................   Passed    0.00 sec
+      Start 46: TriangleExtra.InscribedAndCircumscribedCircleEquilateral
+46/59 Test #46: TriangleExtra.InscribedAndCircumscribedCircleEquilateral .................   Passed    0.00 sec
+      Start 47: TriangleExtra.EulerLineCollinearityProperty
+47/59 Test #47: TriangleExtra.EulerLineCollinearityProperty ..............................   Passed    0.00 sec
+      Start 48: InheritanceExtra.DynamicCastingRelationships
+48/59 Test #48: InheritanceExtra.DynamicCastingRelationships .............................   Passed    0.00 sec
+      Start 49: LineExtra.ConstructionFormsEquivalent
+49/59 Test #49: LineExtra.ConstructionFormsEquivalent ....................................   Passed    0.00 sec
+      Start 50: EllipseExtra.PropertiesFociEccentricityAndContainment
+50/59 Test #50: EllipseExtra.PropertiesFociEccentricityAndContainment ....................   Passed    0.00 sec
+      Start 51: RectangleExtra.DiagonalsAndCenter
+51/59 Test #51: RectangleExtra.DiagonalsAndCenter ........................................   Passed    0.00 sec
+      Start 52: AlgoFiles.PointInside_All
+52/59 Test #52: AlgoFiles.PointInside_All ................................................   Passed    0.01 sec
+      Start 53: AlgoFiles.Convex_All
+53/59 Test #53: AlgoFiles.Convex_All .....................................................   Passed    0.14 sec
+      Start 54: Geometry.TestTransformationComposition
+54/59 Test #54: Geometry.TestTransformationComposition ...................................   Passed    0.00 sec
+      Start 55: GeometryTest.RoundTransformation
+55/59 Test #55: GeometryTest.RoundTransformation .........................................   Passed   11.08 sec
+      Start 56: GeometryTest.RandomRotateReflect
+56/59 Test #56: GeometryTest.RandomRotateReflect .........................................   Passed   12.16 sec
+      Start 57: GeometryTest.RandomRotateReflectScale
+57/59 Test #57: GeometryTest.RandomRotateReflectScale ....................................   Passed    9.28 sec
+      Start 58: Geometry.FreeDistanceFunctions_BigRandom
+58/59 Test #58: Geometry.FreeDistanceFunctions_BigRandom .................................   Passed    0.17 sec
+      Start 59: YourTest.Test
+59/59 Test #59: YourTest.Test ............................................................   Passed    0.00 sec
+
+[0;32m100% tests passed[0;0m, 0 tests failed[0;0m out of 59
+
+Total Test time (real) =  33.23 sec

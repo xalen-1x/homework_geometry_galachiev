@@ -1,0 +1,2 @@
+/usr/bin/ar qc libgeometry_impl.a CMakeFiles/geometry_impl.dir/src/derived_polygons.cpp.o CMakeFiles/geometry_impl.dir/src/ellipse.cpp.o CMakeFiles/geometry_impl.dir/src/line.cpp.o CMakeFiles/geometry_impl.dir/src/point_vector.cpp.o CMakeFiles/geometry_impl.dir/src/polygon.cpp.o CMakeFiles/geometry_impl.dir/src/shape.cpp.o
+/usr/bin/ranlib libgeometry_impl.a

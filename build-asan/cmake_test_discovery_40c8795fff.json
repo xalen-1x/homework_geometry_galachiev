@@ -1,0 +1,107 @@
+{
+  "tests": 13,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Point",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConstructionAndComparison",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 412
+        }
+      ]
+    },
+    {
+      "name": "Line",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConstructionAndComparison",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 426
+        }
+      ]
+    },
+    {
+      "name": "Polygon",
+      "tests": 8,
+      "testsuite": [
+        {
+          "name": "Construction",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 466
+        },
+        {
+          "name": "GetVerticesOfRValue",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 482
+        },
+        {
+          "name": "PerimeterAndArea",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 497
+        },
+        {
+          "name": "IsConvex",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 506
+        },
+        {
+          "name": "ContainsPoint",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 514
+        },
+        {
+          "name": "TrivialComparisons",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 523
+        },
+        {
+          "name": "Comparisons",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 538
+        },
+        {
+          "name": "Transforms",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 567
+        }
+      ]
+    },
+    {
+      "name": "Ellipse",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConstructionAndGetters",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 622
+        }
+      ]
+    },
+    {
+      "name": "Rectangle",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Construction",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 678
+        }
+      ]
+    },
+    {
+      "name": "Triangle",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConstructionAndGetters",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/public_test.cpp",
+          "line": 687
+        }
+      ]
+    }
+  ]
+}

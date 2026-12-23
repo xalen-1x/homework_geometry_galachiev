@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "Geometry",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "FreeDistanceFunctions_BigRandom",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/internal\/funny\/test.cpp",
+          "line": 135
+        }
+      ]
+    }
+  ]
+}

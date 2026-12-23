@@ -1,0 +1,5 @@
+if(EXISTS "/home/vito/prac_c++/homework/geometry/build/test_geometry_fuzzing[1]_tests.cmake")
+  include("/home/vito/prac_c++/homework/geometry/build/test_geometry_fuzzing[1]_tests.cmake")
+else()
+  add_test(test_geometry_fuzzing_NOT_BUILT test_geometry_fuzzing_NOT_BUILT)
+endif()

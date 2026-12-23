@@ -1,0 +1,1596 @@
+Start testing: Dec 23 15:29 MSK
+----------------------------------------------------------
+1/59 Testing: Point.ConstructionAndComparison
+1/59 Test: Point.ConstructionAndComparison
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Point.ConstructionAndComparison" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Point.ConstructionAndComparison" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Point.ConstructionAndComparison
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Point
+[ RUN      ] Point.ConstructionAndComparison
+[       OK ] Point.ConstructionAndComparison (0 ms)
+[----------] 1 test from Point (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Point.ConstructionAndComparison" end time: Dec 23 15:29 MSK
+"Point.ConstructionAndComparison" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/59 Testing: Line.ConstructionAndComparison
+2/59 Test: Line.ConstructionAndComparison
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Line.ConstructionAndComparison" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Line.ConstructionAndComparison" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Line.ConstructionAndComparison
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Line
+[ RUN      ] Line.ConstructionAndComparison
+[       OK ] Line.ConstructionAndComparison (0 ms)
+[----------] 1 test from Line (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Line.ConstructionAndComparison" end time: Dec 23 15:29 MSK
+"Line.ConstructionAndComparison" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/59 Testing: Polygon.Construction
+3/59 Test: Polygon.Construction
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.Construction" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.Construction" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.Construction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.Construction
+[       OK ] Polygon.Construction (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.Construction" end time: Dec 23 15:29 MSK
+"Polygon.Construction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/59 Testing: Polygon.GetVerticesOfRValue
+4/59 Test: Polygon.GetVerticesOfRValue
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.GetVerticesOfRValue" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.GetVerticesOfRValue" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.GetVerticesOfRValue
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.GetVerticesOfRValue
+[       OK ] Polygon.GetVerticesOfRValue (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.GetVerticesOfRValue" end time: Dec 23 15:29 MSK
+"Polygon.GetVerticesOfRValue" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/59 Testing: Polygon.PerimeterAndArea
+5/59 Test: Polygon.PerimeterAndArea
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.PerimeterAndArea" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.PerimeterAndArea" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.PerimeterAndArea
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.PerimeterAndArea
+[       OK ] Polygon.PerimeterAndArea (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.PerimeterAndArea" end time: Dec 23 15:29 MSK
+"Polygon.PerimeterAndArea" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/59 Testing: Polygon.IsConvex
+6/59 Test: Polygon.IsConvex
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.IsConvex" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.IsConvex" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.IsConvex
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.IsConvex
+[       OK ] Polygon.IsConvex (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.IsConvex" end time: Dec 23 15:29 MSK
+"Polygon.IsConvex" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/59 Testing: Polygon.ContainsPoint
+7/59 Test: Polygon.ContainsPoint
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.ContainsPoint" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.ContainsPoint" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.ContainsPoint
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.ContainsPoint
+[       OK ] Polygon.ContainsPoint (1 ms)
+[----------] 1 test from Polygon (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.ContainsPoint" end time: Dec 23 15:29 MSK
+"Polygon.ContainsPoint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/59 Testing: Polygon.TrivialComparisons
+8/59 Test: Polygon.TrivialComparisons
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.TrivialComparisons" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.TrivialComparisons" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.TrivialComparisons
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.TrivialComparisons
+[       OK ] Polygon.TrivialComparisons (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.TrivialComparisons" end time: Dec 23 15:29 MSK
+"Polygon.TrivialComparisons" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/59 Testing: Polygon.Comparisons
+9/59 Test: Polygon.Comparisons
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.Comparisons" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.Comparisons" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.Comparisons
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.Comparisons
+[       OK ] Polygon.Comparisons (14 ms)
+[----------] 1 test from Polygon (14 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (14 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.Comparisons" end time: Dec 23 15:29 MSK
+"Polygon.Comparisons" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/59 Testing: Polygon.Transforms
+10/59 Test: Polygon.Transforms
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Polygon.Transforms" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.Transforms" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.Transforms
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.Transforms
+[       OK ] Polygon.Transforms (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.Transforms" end time: Dec 23 15:29 MSK
+"Polygon.Transforms" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/59 Testing: Ellipse.ConstructionAndGetters
+11/59 Test: Ellipse.ConstructionAndGetters
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Ellipse.ConstructionAndGetters" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Ellipse.ConstructionAndGetters" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Ellipse.ConstructionAndGetters
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ellipse
+[ RUN      ] Ellipse.ConstructionAndGetters
+[       OK ] Ellipse.ConstructionAndGetters (0 ms)
+[----------] 1 test from Ellipse (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Ellipse.ConstructionAndGetters" end time: Dec 23 15:29 MSK
+"Ellipse.ConstructionAndGetters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/59 Testing: Rectangle.Construction
+12/59 Test: Rectangle.Construction
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Rectangle.Construction" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Rectangle.Construction" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Rectangle.Construction
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Rectangle
+[ RUN      ] Rectangle.Construction
+[       OK ] Rectangle.Construction (0 ms)
+[----------] 1 test from Rectangle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Rectangle.Construction" end time: Dec 23 15:29 MSK
+"Rectangle.Construction" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/59 Testing: Triangle.ConstructionAndGetters
+13/59 Test: Triangle.ConstructionAndGetters
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry" "--gtest_filter=Triangle.ConstructionAndGetters" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Triangle.ConstructionAndGetters" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Triangle.ConstructionAndGetters
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Triangle
+[ RUN      ] Triangle.ConstructionAndGetters
+[       OK ] Triangle.ConstructionAndGetters (0 ms)
+[----------] 1 test from Triangle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Triangle.ConstructionAndGetters" end time: Dec 23 15:29 MSK
+"Triangle.ConstructionAndGetters" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/59 Testing: Basic.Distance
+14/59 Test: Basic.Distance
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Basic.Distance" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Basic.Distance" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Basic.Distance
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic
+[ RUN      ] Basic.Distance
+[       OK ] Basic.Distance (0 ms)
+[----------] 1 test from Basic (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Basic.Distance" end time: Dec 23 15:29 MSK
+"Basic.Distance" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/59 Testing: Basic.SanityCheck
+15/59 Test: Basic.SanityCheck
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Basic.SanityCheck" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Basic.SanityCheck" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Basic.SanityCheck
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic
+[ RUN      ] Basic.SanityCheck
+[       OK ] Basic.SanityCheck (239 ms)
+[----------] 1 test from Basic (239 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (239 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"Basic.SanityCheck" end time: Dec 23 15:29 MSK
+"Basic.SanityCheck" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/59 Testing: Basic.Shape
+16/59 Test: Basic.Shape
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Basic.Shape" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Basic.Shape" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Basic.Shape
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Basic
+[ RUN      ] Basic.Shape
+[       OK ] Basic.Shape (0 ms)
+[----------] 1 test from Basic (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Basic.Shape" end time: Dec 23 15:29 MSK
+"Basic.Shape" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/59 Testing: Polygon.Equality
+17/59 Test: Polygon.Equality
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Polygon.Equality" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.Equality" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.Equality
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.Equality
+[       OK ] Polygon.Equality (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.Equality" end time: Dec 23 15:29 MSK
+"Polygon.Equality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/59 Testing: Polygon.Convexity
+18/59 Test: Polygon.Convexity
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Polygon.Convexity" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.Convexity" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.Convexity
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.Convexity
+[       OK ] Polygon.Convexity (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.Convexity" end time: Dec 23 15:29 MSK
+"Polygon.Convexity" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/59 Testing: Polygon.Area
+19/59 Test: Polygon.Area
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Polygon.Area" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.Area" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.Area
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.Area
+[       OK ] Polygon.Area (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.Area" end time: Dec 23 15:29 MSK
+"Polygon.Area" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/59 Testing: Polygon.SimilarityCongruency
+20/59 Test: Polygon.SimilarityCongruency
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Polygon.SimilarityCongruency" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.SimilarityCongruency" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.SimilarityCongruency
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.SimilarityCongruency
+[       OK ] Polygon.SimilarityCongruency (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.SimilarityCongruency" end time: Dec 23 15:29 MSK
+"Polygon.SimilarityCongruency" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/59 Testing: Polygon.Transform
+21/59 Test: Polygon.Transform
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Polygon.Transform" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Polygon.Transform" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Polygon.Transform
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Polygon
+[ RUN      ] Polygon.Transform
+[       OK ] Polygon.Transform (0 ms)
+[----------] 1 test from Polygon (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Polygon.Transform" end time: Dec 23 15:29 MSK
+"Polygon.Transform" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/59 Testing: Inheritance.Equality
+22/59 Test: Inheritance.Equality
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Inheritance.Equality" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Inheritance.Equality" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Inheritance.Equality
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Inheritance
+[ RUN      ] Inheritance.Equality
+[       OK ] Inheritance.Equality (0 ms)
+[----------] 1 test from Inheritance (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Inheritance.Equality" end time: Dec 23 15:29 MSK
+"Inheritance.Equality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/59 Testing: Inheritance.Inequality
+23/59 Test: Inheritance.Inequality
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Inheritance.Inequality" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Inheritance.Inequality" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Inheritance.Inequality
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Inheritance
+[ RUN      ] Inheritance.Inequality
+[       OK ] Inheritance.Inequality (0 ms)
+[----------] 1 test from Inheritance (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Inheritance.Inequality" end time: Dec 23 15:29 MSK
+"Inheritance.Inequality" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/59 Testing: Stress.ContaintsPoint
+24/59 Test: Stress.ContaintsPoint
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Stress.ContaintsPoint" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Stress.ContaintsPoint" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Stress.ContaintsPoint
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Stress
+[ RUN      ] Stress.ContaintsPoint
+[       OK ] Stress.ContaintsPoint (0 ms)
+[----------] 1 test from Stress (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Stress.ContaintsPoint" end time: Dec 23 15:29 MSK
+"Stress.ContaintsPoint" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/59 Testing: Rectangle.ConstructFromRatio
+25/59 Test: Rectangle.ConstructFromRatio
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Rectangle.ConstructFromRatio" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Rectangle.ConstructFromRatio" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Rectangle.ConstructFromRatio
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Rectangle
+[ RUN      ] Rectangle.ConstructFromRatio
+[       OK ] Rectangle.ConstructFromRatio (0 ms)
+[----------] 1 test from Rectangle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Rectangle.ConstructFromRatio" end time: Dec 23 15:29 MSK
+"Rectangle.ConstructFromRatio" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/59 Testing: Ellipse.Basic
+26/59 Test: Ellipse.Basic
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Ellipse.Basic" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Ellipse.Basic" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Ellipse.Basic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Ellipse
+[ RUN      ] Ellipse.Basic
+[       OK ] Ellipse.Basic (0 ms)
+[----------] 1 test from Ellipse (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Ellipse.Basic" end time: Dec 23 15:29 MSK
+"Ellipse.Basic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/59 Testing: Triangle.Basic
+27/59 Test: Triangle.Basic
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Triangle.Basic" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Triangle.Basic" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Triangle.Basic
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Triangle
+[ RUN      ] Triangle.Basic
+[       OK ] Triangle.Basic (0 ms)
+[----------] 1 test from Triangle (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Triangle.Basic" end time: Dec 23 15:29 MSK
+"Triangle.Basic" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/59 Testing: PolygonExtra.EqualityVariants
+28/59 Test: PolygonExtra.EqualityVariants
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=PolygonExtra.EqualityVariants" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"PolygonExtra.EqualityVariants" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PolygonExtra.EqualityVariants
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PolygonExtra
+[ RUN      ] PolygonExtra.EqualityVariants
+[       OK ] PolygonExtra.EqualityVariants (0 ms)
+[----------] 1 test from PolygonExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PolygonExtra.EqualityVariants" end time: Dec 23 15:29 MSK
+"PolygonExtra.EqualityVariants" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/59 Testing: PolygonExtra.CongruentSquares
+29/59 Test: PolygonExtra.CongruentSquares
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=PolygonExtra.CongruentSquares" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"PolygonExtra.CongruentSquares" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PolygonExtra.CongruentSquares
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PolygonExtra
+[ RUN      ] PolygonExtra.CongruentSquares
+[       OK ] PolygonExtra.CongruentSquares (0 ms)
+[----------] 1 test from PolygonExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PolygonExtra.CongruentSquares" end time: Dec 23 15:29 MSK
+"PolygonExtra.CongruentSquares" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/59 Testing: PolygonExtra.SimilarSquaresAndRectangle
+30/59 Test: PolygonExtra.SimilarSquaresAndRectangle
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=PolygonExtra.SimilarSquaresAndRectangle" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"PolygonExtra.SimilarSquaresAndRectangle" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PolygonExtra.SimilarSquaresAndRectangle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PolygonExtra
+[ RUN      ] PolygonExtra.SimilarSquaresAndRectangle
+[       OK ] PolygonExtra.SimilarSquaresAndRectangle (0 ms)
+[----------] 1 test from PolygonExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PolygonExtra.SimilarSquaresAndRectangle" end time: Dec 23 15:29 MSK
+"PolygonExtra.SimilarSquaresAndRectangle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/59 Testing: PolygonExtra.DerivedShapesSimilarityAndCongruence
+31/59 Test: PolygonExtra.DerivedShapesSimilarityAndCongruence
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=PolygonExtra.DerivedShapesSimilarityAndCongruence" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"PolygonExtra.DerivedShapesSimilarityAndCongruence" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PolygonExtra.DerivedShapesSimilarityAndCongruence
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PolygonExtra
+[ RUN      ] PolygonExtra.DerivedShapesSimilarityAndCongruence
+[       OK ] PolygonExtra.DerivedShapesSimilarityAndCongruence (0 ms)
+[----------] 1 test from PolygonExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PolygonExtra.DerivedShapesSimilarityAndCongruence" end time: Dec 23 15:29 MSK
+"PolygonExtra.DerivedShapesSimilarityAndCongruence" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/59 Testing: PolygonExtra.ConcavityAndPointInclusion
+32/59 Test: PolygonExtra.ConcavityAndPointInclusion
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=PolygonExtra.ConcavityAndPointInclusion" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"PolygonExtra.ConcavityAndPointInclusion" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PolygonExtra.ConcavityAndPointInclusion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PolygonExtra
+[ RUN      ] PolygonExtra.ConcavityAndPointInclusion
+[       OK ] PolygonExtra.ConcavityAndPointInclusion (0 ms)
+[----------] 1 test from PolygonExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PolygonExtra.ConcavityAndPointInclusion" end time: Dec 23 15:29 MSK
+"PolygonExtra.ConcavityAndPointInclusion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/59 Testing: Transformations.RotationKeepsPerimeterAndArea
+33/59 Test: Transformations.RotationKeepsPerimeterAndArea
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Transformations.RotationKeepsPerimeterAndArea" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Transformations.RotationKeepsPerimeterAndArea" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Transformations.RotationKeepsPerimeterAndArea
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transformations
+[ RUN      ] Transformations.RotationKeepsPerimeterAndArea
+[       OK ] Transformations.RotationKeepsPerimeterAndArea (0 ms)
+[----------] 1 test from Transformations (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transformations.RotationKeepsPerimeterAndArea" end time: Dec 23 15:29 MSK
+"Transformations.RotationKeepsPerimeterAndArea" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/59 Testing: Transformations.ScalingChangesPerimeterAndArea
+34/59 Test: Transformations.ScalingChangesPerimeterAndArea
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Transformations.ScalingChangesPerimeterAndArea" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Transformations.ScalingChangesPerimeterAndArea" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Transformations.ScalingChangesPerimeterAndArea
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transformations
+[ RUN      ] Transformations.ScalingChangesPerimeterAndArea
+[       OK ] Transformations.ScalingChangesPerimeterAndArea (0 ms)
+[----------] 1 test from Transformations (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transformations.ScalingChangesPerimeterAndArea" end time: Dec 23 15:29 MSK
+"Transformations.ScalingChangesPerimeterAndArea" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/59 Testing: Transformations.ScalingWithNegativeCoefficient
+35/59 Test: Transformations.ScalingWithNegativeCoefficient
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Transformations.ScalingWithNegativeCoefficient" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Transformations.ScalingWithNegativeCoefficient" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Transformations.ScalingWithNegativeCoefficient
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transformations
+[ RUN      ] Transformations.ScalingWithNegativeCoefficient
+[       OK ] Transformations.ScalingWithNegativeCoefficient (0 ms)
+[----------] 1 test from Transformations (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transformations.ScalingWithNegativeCoefficient" end time: Dec 23 15:29 MSK
+"Transformations.ScalingWithNegativeCoefficient" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/59 Testing: Transformations.TriangleTransformComposition_FuzzPreview
+36/59 Test: Transformations.TriangleTransformComposition_FuzzPreview
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Transformations.TriangleTransformComposition_FuzzPreview" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Transformations.TriangleTransformComposition_FuzzPreview" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Transformations.TriangleTransformComposition_FuzzPreview
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transformations
+[ RUN      ] Transformations.TriangleTransformComposition_FuzzPreview
+[       OK ] Transformations.TriangleTransformComposition_FuzzPreview (0 ms)
+[----------] 1 test from Transformations (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transformations.TriangleTransformComposition_FuzzPreview" end time: Dec 23 15:29 MSK
+"Transformations.TriangleTransformComposition_FuzzPreview" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/59 Testing: Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview
+37/59 Test: Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transformations
+[ RUN      ] Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview
+[       OK ] Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview (0 ms)
+[----------] 1 test from Transformations (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview" end time: Dec 23 15:29 MSK
+"Transformations.ShapeTransformCompositionForDifferentTypes_FuzzPreview" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/59 Testing: Transformations.ReflectionByLine
+38/59 Test: Transformations.ReflectionByLine
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=Transformations.ReflectionByLine" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Transformations.ReflectionByLine" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Transformations.ReflectionByLine
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Transformations
+[ RUN      ] Transformations.ReflectionByLine
+[       OK ] Transformations.ReflectionByLine (0 ms)
+[----------] 1 test from Transformations (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Transformations.ReflectionByLine" end time: Dec 23 15:29 MSK
+"Transformations.ReflectionByLine" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/59 Testing: GeometryTheorems.ButterflyLemma
+39/59 Test: GeometryTheorems.ButterflyLemma
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=GeometryTheorems.ButterflyLemma" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"GeometryTheorems.ButterflyLemma" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GeometryTheorems.ButterflyLemma
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GeometryTheorems
+[ RUN      ] GeometryTheorems.ButterflyLemma
+[       OK ] GeometryTheorems.ButterflyLemma (0 ms)
+[----------] 1 test from GeometryTheorems (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GeometryTheorems.ButterflyLemma" end time: Dec 23 15:29 MSK
+"GeometryTheorems.ButterflyLemma" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/59 Testing: GeometryTheorems.PtolemyForCyclicQuadrilateral
+40/59 Test: GeometryTheorems.PtolemyForCyclicQuadrilateral
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=GeometryTheorems.PtolemyForCyclicQuadrilateral" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"GeometryTheorems.PtolemyForCyclicQuadrilateral" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GeometryTheorems.PtolemyForCyclicQuadrilateral
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GeometryTheorems
+[ RUN      ] GeometryTheorems.PtolemyForCyclicQuadrilateral
+[       OK ] GeometryTheorems.PtolemyForCyclicQuadrilateral (0 ms)
+[----------] 1 test from GeometryTheorems (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GeometryTheorems.PtolemyForCyclicQuadrilateral" end time: Dec 23 15:29 MSK
+"GeometryTheorems.PtolemyForCyclicQuadrilateral" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/59 Testing: GeometryTheorems.GeometricMeanInRightTriangle
+41/59 Test: GeometryTheorems.GeometricMeanInRightTriangle
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=GeometryTheorems.GeometricMeanInRightTriangle" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"GeometryTheorems.GeometricMeanInRightTriangle" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GeometryTheorems.GeometricMeanInRightTriangle
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GeometryTheorems
+[ RUN      ] GeometryTheorems.GeometricMeanInRightTriangle
+[       OK ] GeometryTheorems.GeometricMeanInRightTriangle (0 ms)
+[----------] 1 test from GeometryTheorems (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GeometryTheorems.GeometricMeanInRightTriangle" end time: Dec 23 15:29 MSK
+"GeometryTheorems.GeometricMeanInRightTriangle" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/59 Testing: GeometryTheorems.EGEParallelogramTrapezoidArea
+42/59 Test: GeometryTheorems.EGEParallelogramTrapezoidArea
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=GeometryTheorems.EGEParallelogramTrapezoidArea" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"GeometryTheorems.EGEParallelogramTrapezoidArea" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GeometryTheorems.EGEParallelogramTrapezoidArea
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GeometryTheorems
+[ RUN      ] GeometryTheorems.EGEParallelogramTrapezoidArea
+[       OK ] GeometryTheorems.EGEParallelogramTrapezoidArea (0 ms)
+[----------] 1 test from GeometryTheorems (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"GeometryTheorems.EGEParallelogramTrapezoidArea" end time: Dec 23 15:29 MSK
+"GeometryTheorems.EGEParallelogramTrapezoidArea" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/59 Testing: PolymorphismExtra.VirtualAreaAndPerimeter
+43/59 Test: PolymorphismExtra.VirtualAreaAndPerimeter
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=PolymorphismExtra.VirtualAreaAndPerimeter" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"PolymorphismExtra.VirtualAreaAndPerimeter" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PolymorphismExtra.VirtualAreaAndPerimeter
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PolymorphismExtra
+[ RUN      ] PolymorphismExtra.VirtualAreaAndPerimeter
+[       OK ] PolymorphismExtra.VirtualAreaAndPerimeter (0 ms)
+[----------] 1 test from PolymorphismExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PolymorphismExtra.VirtualAreaAndPerimeter" end time: Dec 23 15:29 MSK
+"PolymorphismExtra.VirtualAreaAndPerimeter" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/59 Testing: PolymorphismExtra.HeterogeneousPolygonComparison
+44/59 Test: PolymorphismExtra.HeterogeneousPolygonComparison
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=PolymorphismExtra.HeterogeneousPolygonComparison" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"PolymorphismExtra.HeterogeneousPolygonComparison" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = PolymorphismExtra.HeterogeneousPolygonComparison
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from PolymorphismExtra
+[ RUN      ] PolymorphismExtra.HeterogeneousPolygonComparison
+[       OK ] PolymorphismExtra.HeterogeneousPolygonComparison (0 ms)
+[----------] 1 test from PolymorphismExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"PolymorphismExtra.HeterogeneousPolygonComparison" end time: Dec 23 15:29 MSK
+"PolymorphismExtra.HeterogeneousPolygonComparison" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/59 Testing: TriangleExtra.InscribedAndCircumscribedCircleRight345
+45/59 Test: TriangleExtra.InscribedAndCircumscribedCircleRight345
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=TriangleExtra.InscribedAndCircumscribedCircleRight345" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"TriangleExtra.InscribedAndCircumscribedCircleRight345" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TriangleExtra.InscribedAndCircumscribedCircleRight345
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TriangleExtra
+[ RUN      ] TriangleExtra.InscribedAndCircumscribedCircleRight345
+[       OK ] TriangleExtra.InscribedAndCircumscribedCircleRight345 (0 ms)
+[----------] 1 test from TriangleExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TriangleExtra.InscribedAndCircumscribedCircleRight345" end time: Dec 23 15:29 MSK
+"TriangleExtra.InscribedAndCircumscribedCircleRight345" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/59 Testing: TriangleExtra.InscribedAndCircumscribedCircleEquilateral
+46/59 Test: TriangleExtra.InscribedAndCircumscribedCircleEquilateral
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=TriangleExtra.InscribedAndCircumscribedCircleEquilateral" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"TriangleExtra.InscribedAndCircumscribedCircleEquilateral" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TriangleExtra.InscribedAndCircumscribedCircleEquilateral
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TriangleExtra
+[ RUN      ] TriangleExtra.InscribedAndCircumscribedCircleEquilateral
+[       OK ] TriangleExtra.InscribedAndCircumscribedCircleEquilateral (0 ms)
+[----------] 1 test from TriangleExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TriangleExtra.InscribedAndCircumscribedCircleEquilateral" end time: Dec 23 15:29 MSK
+"TriangleExtra.InscribedAndCircumscribedCircleEquilateral" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/59 Testing: TriangleExtra.EulerLineCollinearityProperty
+47/59 Test: TriangleExtra.EulerLineCollinearityProperty
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=TriangleExtra.EulerLineCollinearityProperty" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"TriangleExtra.EulerLineCollinearityProperty" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = TriangleExtra.EulerLineCollinearityProperty
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from TriangleExtra
+[ RUN      ] TriangleExtra.EulerLineCollinearityProperty
+[       OK ] TriangleExtra.EulerLineCollinearityProperty (0 ms)
+[----------] 1 test from TriangleExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"TriangleExtra.EulerLineCollinearityProperty" end time: Dec 23 15:29 MSK
+"TriangleExtra.EulerLineCollinearityProperty" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/59 Testing: InheritanceExtra.DynamicCastingRelationships
+48/59 Test: InheritanceExtra.DynamicCastingRelationships
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=InheritanceExtra.DynamicCastingRelationships" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"InheritanceExtra.DynamicCastingRelationships" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = InheritanceExtra.DynamicCastingRelationships
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from InheritanceExtra
+[ RUN      ] InheritanceExtra.DynamicCastingRelationships
+[       OK ] InheritanceExtra.DynamicCastingRelationships (0 ms)
+[----------] 1 test from InheritanceExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"InheritanceExtra.DynamicCastingRelationships" end time: Dec 23 15:29 MSK
+"InheritanceExtra.DynamicCastingRelationships" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/59 Testing: LineExtra.ConstructionFormsEquivalent
+49/59 Test: LineExtra.ConstructionFormsEquivalent
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=LineExtra.ConstructionFormsEquivalent" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"LineExtra.ConstructionFormsEquivalent" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = LineExtra.ConstructionFormsEquivalent
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from LineExtra
+[ RUN      ] LineExtra.ConstructionFormsEquivalent
+[       OK ] LineExtra.ConstructionFormsEquivalent (0 ms)
+[----------] 1 test from LineExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"LineExtra.ConstructionFormsEquivalent" end time: Dec 23 15:29 MSK
+"LineExtra.ConstructionFormsEquivalent" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/59 Testing: EllipseExtra.PropertiesFociEccentricityAndContainment
+50/59 Test: EllipseExtra.PropertiesFociEccentricityAndContainment
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=EllipseExtra.PropertiesFociEccentricityAndContainment" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"EllipseExtra.PropertiesFociEccentricityAndContainment" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = EllipseExtra.PropertiesFociEccentricityAndContainment
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from EllipseExtra
+[ RUN      ] EllipseExtra.PropertiesFociEccentricityAndContainment
+[       OK ] EllipseExtra.PropertiesFociEccentricityAndContainment (0 ms)
+[----------] 1 test from EllipseExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"EllipseExtra.PropertiesFociEccentricityAndContainment" end time: Dec 23 15:29 MSK
+"EllipseExtra.PropertiesFociEccentricityAndContainment" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/59 Testing: RectangleExtra.DiagonalsAndCenter
+51/59 Test: RectangleExtra.DiagonalsAndCenter
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=RectangleExtra.DiagonalsAndCenter" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"RectangleExtra.DiagonalsAndCenter" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = RectangleExtra.DiagonalsAndCenter
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from RectangleExtra
+[ RUN      ] RectangleExtra.DiagonalsAndCenter
+[       OK ] RectangleExtra.DiagonalsAndCenter (0 ms)
+[----------] 1 test from RectangleExtra (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"RectangleExtra.DiagonalsAndCenter" end time: Dec 23 15:29 MSK
+"RectangleExtra.DiagonalsAndCenter" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/59 Testing: AlgoFiles.PointInside_All
+52/59 Test: AlgoFiles.PointInside_All
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=AlgoFiles.PointInside_All" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"AlgoFiles.PointInside_All" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AlgoFiles.PointInside_All
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AlgoFiles
+[ RUN      ] AlgoFiles.PointInside_All
+[       OK ] AlgoFiles.PointInside_All (8 ms)
+[----------] 1 test from AlgoFiles (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (8 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"AlgoFiles.PointInside_All" end time: Dec 23 15:29 MSK
+"AlgoFiles.PointInside_All" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/59 Testing: AlgoFiles.Convex_All
+53/59 Test: AlgoFiles.Convex_All
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_internal" "--gtest_filter=AlgoFiles.Convex_All" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"AlgoFiles.Convex_All" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AlgoFiles.Convex_All
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AlgoFiles
+[ RUN      ] AlgoFiles.Convex_All
+[       OK ] AlgoFiles.Convex_All (140 ms)
+[----------] 1 test from AlgoFiles (140 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (140 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"AlgoFiles.Convex_All" end time: Dec 23 15:29 MSK
+"AlgoFiles.Convex_All" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/59 Testing: Geometry.TestTransformationComposition
+54/59 Test: Geometry.TestTransformationComposition
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_fuzzing" "--gtest_filter=Geometry.TestTransformationComposition" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Geometry.TestTransformationComposition" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Geometry.TestTransformationComposition
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Geometry
+[ RUN      ] Geometry.TestTransformationComposition
+[       OK ] Geometry.TestTransformationComposition (0 ms)
+[----------] 1 test from Geometry (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Geometry.TestTransformationComposition" end time: Dec 23 15:29 MSK
+"Geometry.TestTransformationComposition" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/59 Testing: GeometryTest.RoundTransformation
+55/59 Test: GeometryTest.RoundTransformation
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_fuzzing" "--gtest_filter=GeometryTest.RoundTransformation" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"GeometryTest.RoundTransformation" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GeometryTest.RoundTransformation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GeometryTest
+[ RUN      ] GeometryTest.RoundTransformation
+[       OK ] GeometryTest.RoundTransformation (11072 ms)
+[----------] 1 test from GeometryTest (11072 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (11072 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =  11.08 sec
+----------------------------------------------------------
+Test Passed.
+"GeometryTest.RoundTransformation" end time: Dec 23 15:29 MSK
+"GeometryTest.RoundTransformation" time elapsed: 00:00:11
+----------------------------------------------------------
+
+56/59 Testing: GeometryTest.RandomRotateReflect
+56/59 Test: GeometryTest.RandomRotateReflect
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_fuzzing" "--gtest_filter=GeometryTest.RandomRotateReflect" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"GeometryTest.RandomRotateReflect" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GeometryTest.RandomRotateReflect
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GeometryTest
+[ RUN      ] GeometryTest.RandomRotateReflect
+[       OK ] GeometryTest.RandomRotateReflect (12157 ms)
+[----------] 1 test from GeometryTest (12157 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (12157 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =  12.16 sec
+----------------------------------------------------------
+Test Passed.
+"GeometryTest.RandomRotateReflect" end time: Dec 23 15:29 MSK
+"GeometryTest.RandomRotateReflect" time elapsed: 00:00:12
+----------------------------------------------------------
+
+57/59 Testing: GeometryTest.RandomRotateReflectScale
+57/59 Test: GeometryTest.RandomRotateReflectScale
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_fuzzing" "--gtest_filter=GeometryTest.RandomRotateReflectScale" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"GeometryTest.RandomRotateReflectScale" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = GeometryTest.RandomRotateReflectScale
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from GeometryTest
+[ RUN      ] GeometryTest.RandomRotateReflectScale
+[       OK ] GeometryTest.RandomRotateReflectScale (9277 ms)
+[----------] 1 test from GeometryTest (9277 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (9277 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   9.28 sec
+----------------------------------------------------------
+Test Passed.
+"GeometryTest.RandomRotateReflectScale" end time: Dec 23 15:29 MSK
+"GeometryTest.RandomRotateReflectScale" time elapsed: 00:00:09
+----------------------------------------------------------
+
+58/59 Testing: Geometry.FreeDistanceFunctions_BigRandom
+58/59 Test: Geometry.FreeDistanceFunctions_BigRandom
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_funny" "--gtest_filter=Geometry.FreeDistanceFunctions_BigRandom" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"Geometry.FreeDistanceFunctions_BigRandom" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Geometry.FreeDistanceFunctions_BigRandom
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Geometry
+[ RUN      ] Geometry.FreeDistanceFunctions_BigRandom
+[       OK ] Geometry.FreeDistanceFunctions_BigRandom (168 ms)
+[----------] 1 test from Geometry (168 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (168 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.17 sec
+----------------------------------------------------------
+Test Passed.
+"Geometry.FreeDistanceFunctions_BigRandom" end time: Dec 23 15:29 MSK
+"Geometry.FreeDistanceFunctions_BigRandom" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/59 Testing: YourTest.Test
+59/59 Test: YourTest.Test
+Command: "/home/vito/prac_c++/homework/geometry/build/test_geometry_playground" "--gtest_filter=YourTest.Test" "--gtest_also_run_disabled_tests"
+Directory: /home/vito/prac_c++/homework/geometry/build
+"YourTest.Test" start time: Dec 23 15:29 MSK
+Output:
+----------------------------------------------------------
+Running main() from /home/vito/prac_c++/homework/geometry/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = YourTest.Test
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from YourTest
+[ RUN      ] YourTest.Test
+[       OK ] YourTest.Test (0 ms)
+[----------] 1 test from YourTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"YourTest.Test" end time: Dec 23 15:29 MSK
+"YourTest.Test" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 23 15:29 MSK

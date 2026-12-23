@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_geometry.dir/link.d CMakeFiles/test_geometry.dir/tests/public_test.cpp.o -o test_geometry  libgeometry_impl.a lib/libgtest_main.a lib/libgtest.a

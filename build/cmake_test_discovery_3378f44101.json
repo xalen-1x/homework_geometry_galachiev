@@ -1,0 +1,17 @@
+{
+  "tests": 1,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "YourTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "Test",
+          "file": "\/home\/vito\/prac_c++\/homework\/geometry\/tests\/playground.cpp",
+          "line": 6
+        }
+      ]
+    }
+  ]
+}
